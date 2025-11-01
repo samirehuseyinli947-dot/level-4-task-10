@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+int main() {
+    double a, b, cavab;
+    char op;
+    cout << "Birinci ədədi daxil et: ";
+    cin >> a;
+    cout << "Əməliyyatı daxil et (+ - * /): ";
+    cin >> op;
+    cout << "İkinci ədədi daxil et: ";
+    cin >> b;
+    if (op == '+')
+        cavab = a + b;
+    else if (op == '-')
+        cavab = a - b;
+    else if (op == '*')
+        cavab = a * b;
+    else if (op == '/')
+        cavab = a / b;
+    else
+        cout << "Yanlış əməliyyat!";
+    cout << "Nəticə: " << cavab;
+    return 0;
+}
